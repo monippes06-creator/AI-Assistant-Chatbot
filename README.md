@@ -1,2 +1,1 @@
-# AI-Assistant-Chatbot
-https://cdn.botpress.cloud/webchat/v3.6/shareable.html?configUrl=https://files.bpcontent.cloud
+https://cdn.botpress.cloud/webchat/v3.6/shareable.html?configUrl=https://files.bpcontent.cloud/2026/06/18/16/20260618161633-UFEO49PR.json&_gl=1*e3oj4k*_gcl_aw*R0NMLjE3ODE4NzgyOTkuQ2owS0NRandyczdSQmhEdUFSSXNBSVZmQkQycDNBcEs2cHhObERjRXR6N0cwMUE0N2NzV0lUMnNCd2s2cFUzMkF1aU5RWGRFUlBJWlF2VWFBdWZnRUFMd193Y0I.*_gcl_au*MTcxMTkzMDg4NS4xNzgxNzY5Mjg2LjE4MDU0ODE1Mi4xNzgxODc5NDk1LjE3ODE4Nzk0OTQ.*_ga*MTk1ODYwNzUzLjE3ODE3NjkyODc.*_ga_HKHSWES9V9*czE3ODIyMjU3OTIkbzkkZzEkdDE3ODIyMjU4MzMkajE5JGwwJGg2MjgxODkwMDk.
